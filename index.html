@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Izul Horror Game Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Montserrat&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="showTime()">
+
+<!-- Banner -->
+<div class="banner text-center text-white">
+    <img src="img/banner.jpeg" alt="Banner Horror" class="banner-img">
+    <h1>Ijul Horror Game Store</h1>
+    <p>Toko Game Horror Jepang</p>
+    <div class="clock mt-2"></div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Ijul Store</a>
+        <div class="navbar-nav">
+            <a class="nav-link" href="index.html">Home</a>
+            <a class="nav-link" href="gallery.html">Gallery</a>
+            <a class="nav-link" href="about.html">About</a>
+            <a class="nav-link" href="contact.html">Contact</a>
+        </div>
+    </div>
+</nav>
+
+<!-- Content -->
+<div class="container my-5 text-white">
+    <h2 id="welcomeText"></h2>
+    <p>
+        <strong>IJUL Horror Game Store</strong> menyediakan berbagai game horror Jepang dengan suasana mencekam, cerita mendalam, dan atmosfer gelap khas budaya Jepang. 
+        Setiap game dirancang untuk menghadirkan pengalaman bermain yang menegangkan, penuh misteri, dan meninggalkan kesan mendalam bagi para pemain.
+    </p>
+    <p>
+        Kami percaya bahwa horror Jepang memiliki keunikan tersendiri melalui kesunyian, simbolisme, dan cerita yang penuh makna. Oleh karena itu, 
+        IJUL Horror Game Store hadir sebagai tempat bagi para pecinta game horror untuk menemukan pengalaman bermain yang berbeda, menegangkan, dan tak terlupakan.
+    </p>
+</div>
+
+<!-- Footer -->
+<footer class="footer text-center">
+    <p>©CopyRight 2025 | Serlysa Zulaiha - 251011700099 - 01SIFP002</p>
+</footer>
+
+<script src="js/clock.js"></script>
+<script>
+    showTime();
+</script>
+<script>
+let name = localStorage.getItem("visitorName");
+document.getElementById("welcomeText").innerHTML =
+    name ? "Selamat Datang, " + name : "Selamat Datang di Ijul Horror Game Store";
+</script>
+
+</body>
+</html>
